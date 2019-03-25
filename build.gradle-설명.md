@@ -1,7 +1,7 @@
 ## Gradle dependencies 설명
 
-`
-dependencies {
+<code>
+    dependencies {
     testCompile group: 'junit', name: 'junit', version: '4.11'
 
     /**
@@ -23,7 +23,7 @@ dependencies {
     // @see         : https://mvnrepository.com/artifact/org.springframework/spring-beans
     // @dependency  : beans, core, jcl
     // @description : 이미 core에 의해 등록되어 있어서 주석 처리
-//    implementation group: 'org.springframework',    name: 'spring-beans',              version: '5.1.3.RELEASE'
+    //    implementation group: 'org.springframework',    name: 'spring-beans',              version: '5.1.3.RELEASE'
 
     // @see         :
     // @dependency  : aop, beans, core, jcl
@@ -62,7 +62,7 @@ dependencies {
     // @see         : https://mvnrepository.com/artifact/org.springframework/spring-jdbc
     // @dependency  : beans, core, jcl, jdbc, tx
     // @description : orm(Object-relational mapping)을 위함. 이는 JPA에서 사용하게 될 듯. 빼 봅시다.
-//    implementation group: 'org.springframework',    name: 'spring-orm',                version: spring_version
+    //    implementation group: 'org.springframework',    name: 'spring-orm',                version: spring_version
 
     // @see         :
     // @dependency  : beans, core, jcl, tx
@@ -173,4 +173,4 @@ dependencies {
     // httpServletRequest 를 위함.
     providedCompile group: 'org.apache.tomcat', name: 'tomcat-catalina', version:'8.0.53'
 }
-`
+</code>
